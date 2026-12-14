@@ -182,6 +182,7 @@
 2. [2025 ICCV] **WildSeg3D: Segment Any 3D Objects in the Wild from 2D Images** [[paper]](https://arxiv.org/pdf/2503.08407)
 3. [2025 ICCV] **CCL-LGS: Contrastive Codebook Learning for 3D Language Gaussian Splatting** [[paper]](https://arxiv.org/pdf/2505.20469) [[code]](https://epsilontl.github.io/CCL-LGS/)
 4. [2026 TIP] **Learning Cross-View Semantic Priors for Single-Reference Unseen Object Pose Estimation** [[paper]](https://arxiv.org/pdf/2606.22076) [[code]](https://github.com/chenjiahongbq/LCVSP/tree/main)
+5. [2026 arXiv] **Entity3R: An End-to-End Entity-Aware Geometric Foundation Model** [[paper]](https://arxiv.org/pdf/2611.35909) [[code]](https://github.com/LiuJF1226/Entity3R) [[home]](https://liujf1226.github.io/Entity3R/)
 
 # Open-Vocabulary Object Detection
 <a name="Open-Vocabulary_Object_Detection"></a>
